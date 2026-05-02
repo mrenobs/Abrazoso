@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AbrazaOsito</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="header" class="header">
+        <div class="header-inner">
+            <a href="#inicio" class="logo">
+                <img src="Imagenes/OSO_DE_PELUCHE_SH108_015_1_1024x1024.jpg" alt="Logo" width="80px">
+            </a>
+ 
+            <nav id="nav-escritorio">
+                <a href="#inicio">Inicio</a>
+                <a href="#catalogo">Tienda</a>
+                <a href="#como-funciona">Cómo funciona</a>
+                <a href="#carrito" class="nav-icono">
+                    🛒
+                    <span id="contador-carrito" class="oculto">0</span>
+                </a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+ 
+            <button class="hamburguesa" id="hamburguesa">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+ 
+        <div class="menu-movil" id="menu-movil">
+            <a href="#inicio" class="link-movil">Inicio</a>
+            <a href="#catalogo" class="link-movil">Tienda</a>
+            <a href="#como-funciona" class="link-movil">Cómo funciona</a>
+            <a href="#carrito" class="link-movil">Carrito</a>
+            <a href="#contacto" class="link-movil">Contacto</a>
+        </div>
+    </header>
+ 
+    <main id="main">
+ 
+        <!-- 🏠 INICIO -->
+        <section id="pagina-inicio" class="pagina activa">
+            <div class="hero">
+                <div class="hero-texto">
+                    <p class="etiqueta">Hecho a mano · Único · Tuyo</p>
+                    <h1>Tu ropa,<br><em>convertida<br>en abrazo</em></h1>
+                    <p class="hero-sub">Transformamos prendas con historia en peluches únicos</p>
+                    <div class="hero-botones">
+                        <a href="#catalogo" class="btn-primario">Ver catálogo</a>
+                        <a href="#como-funciona" class="btn-secundario">Cómo funciona</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-marco">
+                        <div class="img-placeholder grande">🧸</div>
+                    </div>
+                </div>
+            </div>
+ 
+            <div class="highlights">
+                <div class="highlight">
+                    <span>✂️</span>
+                    <h3>100% Artesanal</h3>
+                    <p>Cada pieza se cose a mano, una por una.</p>
+                </div>
+                <div class="highlight">
+                    <span>💌</span>
+                    <h3>Cargado de significado</h3>
+                    <p>Usamos tu prenda, no tela genérica de tienda.</p>
+                </div>
+                <div class="highlight">
+                    <span>🚚</span>
+                    <h3>Envío a toda España</h3>
+                    <p>Lo recibes en casa, bien empaquetado.</p>
+                </div>
+            </div>
+        </section>
+ 
+        <!-- 🛍️ CATÁLOGO -->
+        <section class="pagina" id="pagina-catalogo">
+            <div class="pagina-cabecera">
+                <p class="etiqueta">Catálogo</p>
+                <h2>Trabajos anteriores</h2>
+                <p class="pagina-sub">Cada peluche es único, como la prenda de la que nació</p>
+            </div>
+ 
+            <div class="filtros" id="filtros">
+                <button class="filtro activo" data-cat="todos">Todos</button>
+                <button class="filtro" data-cat="camisetas">Camisetas</button>
+                <button class="filtro" data-cat="jerseys">Jerseys</button>
+                <button class="filtro" data-cat="bebe">Ropa de bebé</button>
+                <button class="filtro" data-cat="otros">Otros</button>
+            </div>
+ 
+            <div class="productos-grid" id="productos-grid">
+                <!-- Se rellena con JS -->
+            </div>
+        </section>
+ 
+        <!-- ⚙️ CÓMO FUNCIONA -->
+        <section id="pagina-como-funciona" class="pagina">
+            <div class="pagina-cabecera">
+                <p class="etiqueta">El proceso</p>
+                <h2>Así funciona</h2>
+                <p class="pagina-sub">Tres pasos para crear algo que durará toda la vida</p>
+            </div>
+ 
+            <div class="pasos">
+                <div class="paso">
+                    <div class="paso-num">01</div>
+                    <div class="paso-icono">👕</div>
+                    <h3>Nos envías tu prenda</h3>
+                    <p>Una camiseta, un jersey, un body de bebé... Nos la envías por correo.</p>
+                </div>
+                <div class="paso">
+                    <div class="paso-num">02</div>
+                    <div class="paso-icono">✂️</div>
+                    <h3>Diseñamos juntas</h3>
+                    <p>Elegimos forma, tamaño y detalles. Te enviamos una previsualización antes de empezar.</p>
+                </div>
+                <div class="paso">
+                    <div class="paso-num">03</div>
+                    <div class="paso-icono">📦</div>
+                    <h3>Lo recibes en casa</h3>
+                    <p>En 2-3 semanas recibes tu peluche terminado, envuelto con mimo.</p>
+                </div>
+            </div>
+ 
+            <div class="cta-centro">
+                <a href="#catalogo" class="btn-primario">Ver el catálogo</a>
+            </div>
+        </section>
+ 
+        <!-- 🛒 CARRITO -->
+        <section id="pagina-carrito" class="pagina">
+            <div class="pagina-cabecera">
+                <p class="etiqueta">Tu selección</p>
+                <h2>Carrito</h2>
+            </div>
+ 
+            <div class="carrito-layout">
+                <div class="carrito-items" id="carrito-items">
+                    <p class="texto-vacio">Tu carrito está vacío</p>
+                </div>
+ 
+                <div class="carrito-resumen">
+                    <h3>Resumen</h3>
+                    <div class="resumen-fila"><span>Subtotal</span><strong id="carrito-subtotal">0,00 €</strong></div>
+                    <div class="resumen-fila"><span>Envío</span><strong>4,99 €</strong></div>
+                    <div class="resumen-fila total"><span>Total</span><strong id="carrito-total">4,99 €</strong></div>
+ 
+                    <a href="#" class="btn-whatsapp" id="btn-whatsapp">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path>
+                        </svg>
+                        Pedir por WhatsApp 671860690
+                    </a>
+                    <p class="carrito-nota">Te responderemos confirmando el pedido en menos de 24-48h</p>
+                </div>
+            </div>
+        </section>
+        <section id="pagina-contacto" class="pagina">
+        <div class="pagina-cabecera">
+            <p class="etiqueta">Contacto</p>
+            <h2>¿Hablamos?</h2>
+             <p class="pagina-sub">Elige cómo prefieres contactarnos</p>
+        </div>
+
+        <div class="contacto-grid">
+            <a href="https://wa.me/34671860690" target="_blank" class="contacto-card whatsapp">
+                <span class="contacto-icono"><i class="fa-brands fa-whatsapp"></i></span>
+                <h3>WhatsApp</h3>
+                <p>Respuesta en menos de 24h</p>
+                <span class="contacto-accion">Escribir ahora →</span>
+            </a>
+            <a href="https://www.instagram.com/abrazoso_" target="_blank" class="contacto-card instagram">
+                <span class="contacto-icono"><i class="fa-brands fa-instagram"></i></span>
+                <h3>Instagram</h3>
+                <p>Síguenos y mándanos un DM</p>
+                <span class="contacto-accion">Ver perfil →</span>
+            </a>
+            <a href="https://www.tiktok.com/@abrazosito" target="_blank" class="contacto-card tiktok">
+                <span class="contacto-icono"><i class="fa-brands fa-tiktok"></i></span> 
+                <h3>TikTok</h3>
+                <p>Míranos en acción</p>
+                <span class="contacto-accion">Ver perfil →</span>
+            </a>
+        </div>
+
+        <div class="contacto-separador">
+            <span>o escríbenos directamente</span>
+        </div>
+
+        <div class="contacto-form">
+            <div class="campo">
+                <label>Nombre</label>
+                <input type="text" id="contacto-nombre" placeholder="Tu nombre">
+            </div>
+            <div class="campo">
+                <label>¿En qué podemos ayudarte?</label>
+                <textarea id="contacto-mensaje" rows="5" placeholder="Cuéntanos..."></textarea>
+            </div>
+            <button class="btn-primario-ancho" onclick="enviarContactoWhatsApp()">
+             Enviar por WhatsApp
+            </button>
+        </div>
+    </section>
+    </main>
+    <footer>
+        <div class="footer-inner">
+            <p class="logo">AbrazaOsito</p>
+            <p class="footer-copy">© 2025 · Hecho con hilo y corazón</p>
+            <div class="footer-links">
+                <a href="https://www.tiktok.com/@abrazosito" class="hover-pill">
+                    <i class="fa-brands fa-tiktok"></i> TikTok
+                </a>
+                <a href="https://wa.me/34671860690" class="hover-pill">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                </a>
+                <a href="https://www.instagram.com/abrazoso_" class="hover-pill">
+                    <i class="fa-brands fa-instagram"></i> Instagram
+                </a>
+            </div>
+        </div>
+    </footer>
+    
+    
+ 
+    <script src="script.js"></script>
+</body>
+</html>
+ 
